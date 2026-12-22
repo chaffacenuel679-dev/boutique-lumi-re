@@ -3,6 +3,8 @@
 Site vitrine de la boutique **E&G** (bijoux, chaussures, parfums et accessoires — Abomey-Calavi, Bénin).
 Les commandes passent par WhatsApp, le catalogue est stocké dans **Firebase Firestore**.
 
+Adresse officielle : <https://boutique-eg.vercel.app> (une fusion sur `main` met aussi à jour la copie GitHub Pages).
+
 ## Fichiers
 
 | Fichier | Rôle |
@@ -11,11 +13,12 @@ Les commandes passent par WhatsApp, le catalogue est stocké dans **Firebase Fir
 | `firestore.rules` | Règles de sécurité à copier dans la console Firebase |
 | `favicon.svg`, `apple-touch-icon.png` | Icônes de l'onglet et de l'écran d'accueil |
 | `og-image.jpg` | Image d'aperçu quand le lien est partagé (WhatsApp, Facebook…) |
+| `robots.txt`, `sitemap.xml` | Pour les moteurs de recherche |
 
 ## Fonctionnalités
 
 **Côté visiteur**
-- Catalogue avec filtres par catégorie et recherche (3 articles par ligne sur téléphone)
+- Catalogue avec filtres par catégorie et recherche (2 articles par ligne sur téléphone), tolérante aux accents et aux lettres doublées
 - Jusqu'à 3 photos par article, fiche détaillée avec galerie et **zoom** (double appui, pincer)
 - **Vous aimerez aussi** : 4 suggestions en bas de chaque fiche
 - **Favoris ♥** gardés sur le téléphone du visiteur, avec un filtre dédié
@@ -23,6 +26,9 @@ Les commandes passent par WhatsApp, le catalogue est stocké dans **Firebase Fir
 - Panier : toute la sélection est envoyée en **un seul message WhatsApp**
 - Lien direct vers un article (`…/#article-ID`) et bouton « Partager »
 - **Mode sombre / clair** : suit le réglage du téléphone, ou le bouton ☾ / ☀
+
+- Dernier catalogue gardé sur l'appareil : affichage immédiat à la visite suivante, même sans connexion
+- Le bouton Retour du téléphone ferme la fenêtre ouverte au lieu de quitter le site
 
 **Côté admin** (lien « Espace admin » en bas de page, ou `…/#admin`)
 - Barre admin dédiée : ＋ Article · 📢 Bandeau · 📊 Statistiques · Quitter
